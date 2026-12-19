@@ -1,0 +1,52 @@
+{
+  "scenario": "synthetic checkout redesign test; baseline conversion 10%, true effect +0.8pp known only to the simulator (seed=42)",
+  "design": {
+    "baseline_rate": 0.1,
+    "minimum_detectable_effect_pp": 0.8,
+    "alpha": 0.05,
+    "target_power": 0.8,
+    "n_per_group_planned": 22855,
+    "planned_duration_days_at_4000_per_group_per_day": 5.7
+  },
+  "observed": {
+    "control_n": 22855,
+    "treatment_n": 22855,
+    "control_conversions": 2276,
+    "treatment_conversions": 2450
+  },
+  "analysis": {
+    "control_rate": 0.0996,
+    "treatment_rate": 0.1072,
+    "absolute_difference_pp": 0.761,
+    "relative_lift_pct": 7.64,
+    "ci_difference_pp": [
+      0.203,
+      1.32
+    ],
+    "ci_relative_lift_pct": [
+      1.98,
+      13.62
+    ],
+    "z_statistic": 2.673,
+    "p_value": 0.00752,
+    "significant_at_alpha": true,
+    "srm_chi_square": 0.0,
+    "srm_p_value": 1.0,
+    "power_at_true_effect": 0.8,
+    "decision": "SHIP - statistically significant positive effect"
+  },
+  "sample_size_per_group_by_mde": {
+    "mde_0.2pp": 356335,
+    "mde_0.5pp": 57763,
+    "mde_0.8pp": 22855,
+    "mde_1.0pp": 14751,
+    "mde_2.0pp": 3841
+  },
+  "peeking_simulation": {
+    "n_simulations": 2000,
+    "peeks": 10,
+    "alpha": 0.05,
+    "false_positive_rate_single_check": 0.0395,
+    "false_positive_rate_with_peeking": 0.1765
+  }
+}
